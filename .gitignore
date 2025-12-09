@@ -567,8 +567,6 @@ thumb
 sketch
 
 ### VisualStudioCode ###
-.vscode/
-**/.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 # !.vscode/launch.json
@@ -695,3 +693,4 @@ CONTRIBUTION_GUIDE.md
 .qodo
 .windsurfrules
 .windsurf/rules
+config.bat

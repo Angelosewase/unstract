@@ -23,6 +23,9 @@ import { LogsPage } from "../pages/LogsPage.jsx";
 import { deploymentTypes } from "../helpers/GetStaticData.js";
 import ConnectorsPage from "../pages/ConnectorsPage.jsx";
 import { UnstractAdministrationPage } from "../pages/UnstractAdministrationPage.jsx";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 let RequirePlatformAdmin;
 let PlatformAdminPage;

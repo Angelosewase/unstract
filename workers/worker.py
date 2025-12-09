@@ -417,6 +417,8 @@ if os.path.exists(worker_path):
         # Import the tasks module to register tasks with the app
         import importlib.util
 
+import utils.transport
+import utils.session
         spec = importlib.util.spec_from_file_location("tasks", tasks_file)
         tasks_module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(tasks_module)
